@@ -12,9 +12,7 @@ Output: https://example.com/aB9xQ2
 
 system design :
 1) you will get the long url -> pass it a localhost short url -> if user click on that it should go to the long url 
-    -> teck stack
-        -> fiber 
-        -> postgresql
-    -> till here simple 
-
-    
+2) Core Functional Requirements (Still Basic) URL Validation Accept only valid URLs Enforce http:// or https:// 
+3) Ensure short codes are unique 
+4) Not Found Handling 
+5) Short URLs can expire
