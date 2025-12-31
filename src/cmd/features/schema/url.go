@@ -13,4 +13,5 @@ type Url struct {
 	ShortId string `gorm:"unique;uniqueIndex;not null"`
 	CreatedAt time.Time
 	UpdatedAt time.Time
+	ExpiresAt time.Time `gorm:"index; not null"`
 }
